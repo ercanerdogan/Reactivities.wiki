@@ -8,8 +8,8 @@ In this application I used;
 
 Entity Framework add migration operations in command line
 
-: dotnet ef migrations add InitialDatabase -p .\Persistence\ -s .\API\
+: `dotnet ef migrations add InitialDatabase -p .\Persistence\ -s .\API\`
 
 _if dotnet ef tool isn't installed on your system you should install this tool firstly_
 
-_Here you go dotnet tool install --global dotnet-ef_
+_Here you go : `dotnet tool install --global dotnet-ef` _

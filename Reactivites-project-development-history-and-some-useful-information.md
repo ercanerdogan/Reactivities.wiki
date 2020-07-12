@@ -15,3 +15,7 @@ Entity Framework add migration operations via command line
 _if dotnet ef tool isn't installed on your system you should install this tool firstly_
 
 _Here you go_ : `dotnet tool install --global dotnet-ef` 
+
+_update-database migrations via dotnet ef tool `dotnet ef database update`
+
+_P.S. this command isn't necessary for our project because we are checking this at startup.cs before the project run. You can see this in startup.cs_

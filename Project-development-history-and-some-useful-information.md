@@ -5,7 +5,7 @@ In this application I used;
 * Sqlite
 * React 16
 
-_My IDE is Visual Studio Code when I developed this project_
+_My IDE was Visual Studio Code when I developed this project_
 
 
 Entity Framework add migration operations via command line

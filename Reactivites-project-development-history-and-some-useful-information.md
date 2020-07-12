@@ -18,4 +18,4 @@ _Here you go_ : `dotnet tool install --global dotnet-ef`
 
 _update-database migrations via dotnet ef tool `dotnet ef database update`
 
-_P.S. this command isn't necessary for our project because we are checking this at startup.cs before the project run. You can see this in startup.cs_
+_P.S. this command isn't necessary for our project because we are checking this at program.cs before the project run. You can see this in program.cs_

@@ -12,4 +12,4 @@ Entity Framework add migration operations in command line
 
 _if dotnet ef tool isn't installed on your system you should install this tool firstly_
 
-_Here you go : `dotnet tool install --global dotnet-ef` _
+_Here you go_ : `dotnet tool install --global dotnet-ef` 

@@ -6,7 +6,7 @@ In this application I used;
 * React 16
 
 
-Entity Framework add migration operations in command line
+Entity Framework add migration operations by command line
 
 : `dotnet ef migrations add InitialDatabase -p .\Persistence\ -s .\API\`
 
